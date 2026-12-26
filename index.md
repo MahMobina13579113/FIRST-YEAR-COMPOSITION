@@ -15,3 +15,6 @@ Welcome to my class homepage.
 ## Courses
 - Critical Thinking
 - Air Pollution
+## Course Documents
+
+- [Download the Course PDF](https://github.com/MahMobina13579113/FIRST-YEAR-COMPOSITION/raw/main/Reasoning%20sovereignty%20in%20AI-mediated%20writing-%20Writing%20centers%2C%20Generative%20AI%2C%20and%20intellectual%20accountability.pdf)
