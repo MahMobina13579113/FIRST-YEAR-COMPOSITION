@@ -14,8 +14,8 @@ Welcome to my class homepage.
 
 ## Courses
 - Critical Thinking
-- Air Pollution
 
 ## Course Documents
 
 - [Download the Course Syllabus](ENGL_1143_102_Fall_2026_MWF_10AM_Syllabus.pdf)
+
