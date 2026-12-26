@@ -17,4 +17,4 @@ Welcome to my class homepage.
 - Air Pollution
 ## Course Documents
 
-- [Download the Course PDF](https://github.com/MahMobina13579113/FIRST-YEAR-COMPOSITION/raw/main/Reasoning%20sovereignty%20in%20AI-mediated%20writing-%20Writing%20centers%2C%20Generative%20AI%2C%20and%20intellectual%20accountability.pdf)
+- [Download the Course Syllabus](ENGL_1143_102_Fall_2026_MWF_10AM_Syllabus.pdf)
