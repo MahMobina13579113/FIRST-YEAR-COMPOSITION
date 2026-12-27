@@ -1,68 +1,109 @@
-<style>
-  .site-layout {
-    display: flex;
-    gap: 30px;
-    max-width: 1100px;
-    margin: 0 auto;
-  }
-  .site-sidebar {
-    width: 220px;
-    flex-shrink: 0;
-    background: #f6f8fa;
-    padding: 20px;
-    border-radius: 8px;
-    height: fit-content;
-  }
-  .site-sidebar h3 {
-    margin-top: 0;
-    font-size: 1.1em;
-  }
-  .site-sidebar ul {
-    list-style: none;
-    padding-left: 0;
-    margin: 0;
-  }
-  .site-sidebar li {
-    margin-bottom: 10px;
-  }
-  .site-sidebar a {
-    text-decoration: none;
-    color: #0969da;
-  }
-  .site-sidebar a:hover {
-    text-decoration: underline;
-  }
-  .site-content {
-    flex: 1;
-    min-width: 0;
-  }
-  @media (max-width: 700px) {
-    .site-layout {
-      flex-direction: column;
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>First-Year Composition</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      display: flex;
+      min-height: 100vh;
+      color: #24292f;
+      background: #ffffff;
     }
-    .site-sidebar {
-      width: auto;
+    .sidebar {
+      width: 250px;
+      background: #24292f;
+      color: #ffffff;
+      padding: 30px 20px;
+      position: sticky;
+      top: 0;
+      height: 100vh;
+      flex-shrink: 0;
     }
-  }
-</style>
+    .sidebar h2 {
+      font-size: 1.2rem;
+      margin-bottom: 25px;
+      color: #ffffff;
+      border-bottom: 1px solid #444c56;
+      padding-bottom: 12px;
+    }
+    .sidebar ul {
+      list-style: none;
+    }
+    .sidebar li {
+      margin-bottom: 8px;
+    }
+    .sidebar a {
+      color: #c9d1d9;
+      text-decoration: none;
+      display: block;
+      padding: 8px 12px;
+      border-radius: 6px;
+      font-size: 0.95rem;
+    }
+    .sidebar a:hover {
+      background: #444c56;
+      color: #ffffff;
+    }
+    .main-content {
+      flex: 1;
+      padding: 40px 60px;
+      max-width: 900px;
+    }
+    .main-content h1 {
+      font-size: 2rem;
+      margin-bottom: 15px;
+    }
+    .main-content h2 {
+      font-size: 1.4rem;
+      margin-top: 30px;
+      margin-bottom: 12px;
+      border-bottom: 1px solid #eaecef;
+      padding-bottom: 6px;
+    }
+    .main-content p {
+      margin-bottom: 15px;
+      line-height: 1.6;
+    }
+    .main-content ul {
+      margin-left: 20px;
+      margin-bottom: 15px;
+    }
+    .main-content li {
+      margin-bottom: 6px;
+    }
+    .main-content iframe {
+      max-width: 100%;
+      border-radius: 8px;
+      margin: 10px 0;
+    }
+    @media (max-width: 768px) {
+      body { flex-direction: column; }
+      .sidebar { width: 100%; height: auto; position: static; }
+      .main-content { padding: 25px 20px; }
+    }
+  </style>
+</head>
+<body>
 
-<div class="site-layout">
-
-  <div class="site-sidebar">
-    <h3>Navigation</h3>
+  <nav class="sidebar">
+    <h2>Menu</h2>
     <ul>
-      <li><a href="#my-classes">Home</a></li>
-      <li><a href="#course-introduction-video">Course Video</a></li>
-      <li><a href="#courses">Courses</a></li>
-      <li><a href="#course-documents">Course Documents</a></li>
+      <li><a href="#home">🏠 Home</a></li>
+      <li><a href="#video">🎬 Course Video</a></li>
+      <li><a href="#courses">📚 Courses</a></li>
+      <li><a href="#documents">📄 Course Documents</a></li>
     </ul>
-  </div>
+  </nav>
 
-  <div class="site-content">
-    <h1 id="my-classes">My Classes</h1>
+  <main class="main-content">
+    <h1 id="home">My Classes</h1>
     <p>Welcome to my class homepage.</p>
 
-    <h2 id="course-introduction-video">Course Introduction Video</h2>
+    <h2 id="video">Course Introduction Video</h2>
     <iframe width="560" height="315"
       src="https://www.youtube.com/embed/2pavXsCCzR0?start=305"
       title="YouTube video player"
@@ -77,7 +118,7 @@
       <li>Air Pollution</li>
     </ul>
 
-    <h2 id="course-documents">Course Documents</h2>
+    <h2 id="documents">Course Documents</h2>
     <ul>
       <li>
         <a href="https://mahmobina13579113.github.io/FIRST-YEAR-COMPOSITION/ENGL_1143_102_Fall_2026_MWF_10AM_Syllabus.pdf">
@@ -85,7 +126,8 @@
         </a>
       </li>
     </ul>
-  </div>
+  </main>
 
-</div>
+</body>
+</html>
 
