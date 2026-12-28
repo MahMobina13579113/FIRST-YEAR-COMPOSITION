@@ -1,1 +1,123 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ENGL-2223: Professional Writ for Business</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      display: flex;
+      min-height: 100vh;
+      color: #24292f;
+      background: #ffffff;
+    }
+    .sidebar {
+      width: 260px;
+      background: #24292f;
+      color: #ffffff;
+      padding: 30px 20px;
+      position: sticky;
+      top: 0;
+      height: 100vh;
+      flex-shrink: 0;
+      overflow-y: auto;
+    }
+    .sidebar h2 {
+      font-size: 1.2rem;
+      margin-bottom: 25px;
+      color: #ffffff;
+      border-bottom: 1px solid #444c56;
+      padding-bottom: 12px;
+    }
+    .sidebar ul { list-style: none; }
+    .sidebar li { margin-bottom: 8px; }
+    .sidebar a {
+      color: #c9d1d9;
+      text-decoration: none;
+      display: block;
+      padding: 8px 12px;
+      border-radius: 6px;
+      font-size: 0.95rem;
+    }
+    .sidebar a:hover { background: #444c56; color: #ffffff; }
+    .sidebar .submenu {
+      list-style: none;
+      margin: 4px 0 10px 12px;
+      padding-left: 10px;
+      border-left: 2px solid #444c56;
+    }
+    .sidebar .submenu li { margin-bottom: 6px; }
+    .sidebar .submenu a {
+      font-size: 0.82rem;
+      padding: 6px 8px;
+      color: #9ca3af;
+      line-height: 1.3;
+    }
+    .sidebar .submenu a:hover {
+      color: #ffffff;
+      background: #444c56;
+    }
+    .main-content {
+      flex: 1;
+      padding: 40px 60px;
+      max-width: 900px;
+    }
+    .main-content h1 { font-size: 2rem; margin-bottom: 15px; }
+    .main-content h2 {
+      font-size: 1.4rem;
+      margin-top: 30px;
+      margin-bottom: 12px;
+      border-bottom: 1px solid #eaecef;
+      padding-bottom: 6px;
+    }
+    .main-content p { margin-bottom: 15px; line-height: 1.6; }
+    .main-content ul { margin-left: 20px; margin-bottom: 15px; }
+    .main-content li { margin-bottom: 6px; }
+    @media (max-width: 768px) {
+      body { flex-direction: column; }
+      .sidebar { width: 100%; height: auto; position: static; }
+      .main-content { padding: 25px 20px; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="sidebar">
+    <h2>Menu</h2>
+    <ul>
+      <li><a href="index.html">🏠 Home</a></li>
+      <li><a href="index.html#video">🎬 Course Video</a></li>
+      <li>
+        <a href="index.html#courses">📚 Courses</a>
+        <ul class="submenu">
+          <li><a href="engl-1143.html">ENGL-1143: Intro Crit Read-Acad Writing</a></li>
+          <li><a href="engl-2123.html">ENGL-2123: Rhetoric-Visuals/Infographics</a></li>
+          <li><a href="engl-2223.html">ENGL-2223: Professional Writ for Business</a></li>
+        </ul>
+      </li>
+      <li><a href="index.html#documents">📄 Course Documents</a></li>
+    </ul>
+  </nav>
+
+  <main class="main-content">
+    <h1>ENGL-2223: Professional Writ for Business</h1>
+    <p>Welcome to ENGL-2223. Add your course description, schedule, and materials here.</p>
+
+    <h2>Course Information</h2>
+    <ul>
+      <li>Semester: Fall 2026</li>
+      <li>Instructor: Dr. Hamid Reza Moeini</li>
+      <li>Meeting time: MWF 10:00–10:50 AM</li>
+    </ul>
+
+    <h2>Documents</h2>
+    <ul>
+      <li>Add links to your PDFs here (upload them to the repo first).</li>
+    </ul>
+  </main>
+
+</body>
+</html>
